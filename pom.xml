@@ -37,7 +37,7 @@
 		<json.version>20260814</json.version>
 		<microprofile-openapi-api.version>4.2</microprofile-openapi-api.version>
 		<slf4j.version>2.0.20</slf4j.version>
-		<logback-classic.version>1.6.8</logback-classic.version>
+		<logback-classic.version>1.6.10</logback-classic.version>
 	</properties>
 	<dependencyManagement>
 		<dependencies>
